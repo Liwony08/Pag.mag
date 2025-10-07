@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Alto Magdalena</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+   <!-- Barra arriba Start -->
+    
+    <!-- Barra arriba End -->
+
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0">
+    <a href="index.html" class="navbar-brand d-flex align-items-center border-end px-4 px-lg-5">
+        <img src="img/logo_tipo.png" alt="Logo" style="height: 120px;">
+    </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link">Inicio</a>
+                <a href="about.html" class="nav-item nav-link">Sobre el proyecto</a>
+                <a href="service.html" class="nav-item nav-link active">Resultados</a>
+            </div>
+            <a href="https://www.copernicus.eu/es/sobre-copernicus" class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block" target="_blank" rel="noopener noreferrer">
+  Explorar Copernicus<i class="fa fa-arrow-right ms-3"></i>
+</a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5">
+        <div class="container py-5">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">Resultados</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a class="text-white" href="#">Inicio</a></li>
+                    <li class="breadcrumb-item"><a class="text-white" href="#">Sobre el proyecto</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">Resultados</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+  <!-- Añade este estilo CSS en tu <head> o en tu archivo CSS -->
+<style>
+.portfolio-img img {
+  width: 100%;
+  height: 250px; /* Altura fija para uniformar las imágenes */
+  object-fit: cover; /* Ajusta para que la imagen se recorte y no se deforme */
+  display: block; /* Quita espacio debajo de la imagen */
+}
+</style>
+   <!-- Projects Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <h6 class="text-primary">Satelitales</h6>
+            <h1 class="mb-4">Exploración Satelital del Territorio</h1>
+        </div>
+        <div class="row mt-n2 wow fadeInUp" data-wow-delay="0.3s">
+            <div class="col-12 text-center">
+                <ul class="list-inline mb-5" id="portfolio-flters">
+                    <li class="mx-2 active" data-filter="*">Todos</li>
+                    <li class="mx-2" data-filter=".first"> Girardot, Jerusalén y Nariño</li>
+                    <li class="mx-2" data-filter=".second">Ricaurte, Tocaima y Nilo</li>
+                    <li class="mx-2" data-filter=".third">Agua de Dios y Guataquí</li>
+                </ul>
+            </div>
+        </div>
+        <div class="row g-4 portfolio-container wow fadeInUp" data-wow-delay="0.5s">
+
+            <div class="col-lg-4 col-md-6 portfolio-item first">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/girardot1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/girardot1.jpegS" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=14&lat=4.30931&lng=-74.79964&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18X74kTZX%2FZ%2BXxTzuyCzTsf7exbFFKPS%2Btdq2lgKSbmWGuq1tyiNUMnUEp1qRReZd3wZqLl%2FcGsTcrfZz7tt1P9vytgpYGb4m%2BMFKEUAmmvf8d1u8MPUl0m"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">GIRARDOT</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item second">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/ricaurte1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/ricaurte1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.27349&lng=-74.77029&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19kTpcjFbNaWRD7Nhadr0B54nCYtEhR7VeQReInMy%2B5PVjrZdC%2BSOQKq0%2FTPte64TgWHZlV%2BjmIQWurj4Joh0a5YdmDCoGqiwk4ZwT22MUzj4kSIIuvAVj4"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">RICAURTE</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item third">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/agua de dios1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/agua de dios1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.37442&lng=-74.66463&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BHHniLKfnA1AbwzAHigTDaOqnSojAsLuZKFXFy8cgnIJ9IIukzszJgIEfkejGQ1FLvjPU4%2FknQlIwLBdvHYaYlFcjlxKEG1Zvidcrj%2BxQcuNoHKQkh63ry"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">AGUA DE DIOS</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item first">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/jerusalen1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/jerusalen1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.56023&lng=-74.69175&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18VkUZMyPSnEuYh7rkjdXSYNbECavsEYwRsJXq6qQ7RNq7ARo0Dig%2BESG1Tap4r3yJx%2BSd0BpY1ekf3SJQDAxVB25BnAkexepnPJEkPK6imCq600tRLljCl"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">JERUSALÉN</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item second">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/tocaima1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/tocaima1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.45606&lng=-74.63227&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19iHFAg91y2W22VGES9YD6CO88JwSVzoBAKv4QpDyavm%2Be37OXrtpLvIPslu0RYSyq4A%2B8%2B%2BRJgaOJeYkn6MQeAJWkz3Q6HKoZJNzJ%2BKFOXrzNJW2pJTK4T"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">TOCAIMA</h5>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item third">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/guataqui1.jpeg" alt="">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/guataqui1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=16&lat=4.51706&lng=-74.78748&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BT8o%2FDis6wmXF6deDqyjmqdRFHl91O5R1J8cOfV4X5Cb7tZgPC%2FuDNkt5DZxeSCHaY0EulZLZseVo1ZCClHVchBackuNNPluLda0O0LHKJIfoiAwDgAHdY"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">GUATAQUÍ</h5>
+                </div>
+            </div>
+
+            <!-- NARIÑO -->
+            <div class="col-lg-4 col-md-6 portfolio-item first">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/nariño1.jpeg" alt="Proyecto Nariño">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/nariño1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.39294&lng=-74.83877&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18mLRaBIkGbHtqTzhFVEZ2%2BTSR8Q7hvndAcFxXkocWZwB28NykRSXURPfE6M62jkTDA0V5B5d9fhuHhztw0LLu1b3%2FCzDbIVsHZy2EGGA3OUEAsWR08VE%2Bo"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">NARIÑO</h5>
+                </div>
+            </div>
+
+            <!-- NILO -->
+            <div class="col-lg-4 col-md-6 portfolio-item second">
+                <div class="portfolio-img rounded overflow-hidden">
+                    <img class="img-fluid" src="img/nilo1.jpeg" alt="Proyecto Nilo">
+                    <div class="portfolio-btn">
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/nilo1.jpeg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                        <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="https://browser.dataspace.copernicus.eu/?zoom=15&lat=4.43119&lng=-74.62154&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19AH9T7FGDBIV0bUoGMm4XECJ0Qu9mwMCCv%2FKI8Z3Y4e8Jd9yRHzlIEIQrdHYImfJPoqWq3g0rN0ZNmC5fHp4tFM1MMykmyyI%2FDRDo4oJcPqzJ2ZoLuFK6Z"><i class="fa fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="pt-3">
+                    <p class="text-primary mb-0">Imagen satelital</p>
+                    <hr class="text-primary w-25 my-2">
+                    <h5 class="lh-base">NILO</h5>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Projects End -->
+
+
+   <!-- Imagenes satelitales Resultados Start -->
+<div class="container py-5">
+    <h2 class="text-center mb-4">Diagnóstico Ambiental 2019–2024</h2>
+    <p class="text-center mb-5">
+        El análisis de imágenes satelitales del Alto Magdalena revela el desarrollo urbano en Girardot, con problemas ambientales como la pérdida de espacios verdes. Ricaurte muestra un crecimiento moderado, pero la urbanización amenaza las tierras agrícolas y la cuenca del río Magdalena. Agua de Dios conserva espacios verdes y áreas rurales, destacando su importancia para la biodiversidad y el turismo. Guataquí mantiene su carácter rural, con agricultura como actividad principal y áreas protegidas para la sostenibilidad.
+    </p>
+    <div class="row g-4">
+        <!-- Girardot -->
+        <div class="col-md-6">
+            <div class="border rounded p-3 shadow-sm h-100">
+                <img src="img/girardot.jpg" alt="Girardot" class="img-fluid rounded mb-3 mx-auto d-block">
+                <p>📍 <strong>Girardot:</strong> En cada imagen su nubosidad es de 28.5% (2022) y 26.6% (2024), por lo cual se utilizó la capa NDVI combinada por las bandas (B8 – B4) / (B8 + B4), representada con colores verdes que indican alteraciones en la vegetación. 🌿 También se utilizó la capa NDSI (B3 – B8) / (B3 + B8) mostrada en azul para evidenciar crecientes y sequías en los ríos. 💧</p>
+            </div>
+        </div>
+        <!-- Agua de Dios -->
+        <div class="col-md-6">
+            <div class="border rounded p-3 shadow-sm h-100">
+                <img src="img/aguadedios.jpg" alt="Agua de Dios" class="img-fluid rounded mb-3 mx-auto d-block">
+                <p>📍 <strong>Agua de Dios:</strong> En cada imagen su nubosidad es de 34.7% (2021) Y 0.8% (2024) por lo cual se observa que la capa NDVI que esta combinada por las bandas (B8 – B4) / (B8 + B4)
+                    se representan con los colores verdes oscuros y claros donde nos indica que el 23 de enero de 2024 su vegetación 🌳 tuvo alteraciones.</p>
+            </div>
+        </div>
+        <!-- Ricaurte -->
+        <div class="col-md-6">
+            <div class="border rounded p-3 shadow-sm h-100">
+                <img src="img/ricaurte.jpg" alt="Ricaurte" class="img-fluid rounded mb-3 mx-auto d-block">
+                <p>📍 <strong>Ricaurte:</strong>En Ricaurte, la nubosidad en cada imagen fue del 34.7% (2021) y 34.2% (2024), por lo cual se utilizó la capa NDVI, combinada por las bandas (B8 – B4) / (B8 + B4), 
+                    representada en colores verdes oscuros y claros, que indica que el 12 de febrero de 2024 la vegetación tuvo alteraciones debido a la expansión de construcciones 🏗️. Así mismo, se aplicó la capa NDSI, compuesta por las bandas (B3 – B8) / (B3 + B8), representada en color azul, donde se evidencia que sí hubo crecientes y sequías en el río 🌊.</p>
+            </div>
+        </div>
+        <!-- Guataquí -->
+        <div class="col-md-6">
+            <div class="border rounded p-3 shadow-sm h-100">
+                <img src="img/guataqui.png" alt="Guataquí" class="img-fluid rounded mb-3 mx-auto d-block">
+                <p>📍 <strong>Guataquí:</strong> En Guataquí, la nubosidad en cada imagen fue del 25.7% (2019) y 26.6% (2024), por lo cual se utilizó la capa NDVI, combinada por las bandas (B8 – B4) / (B8 + B4),
+                     representada en colores verdes oscuros y claros, indicando que el 07 de mayo de 2024 su vegetación no tuvo alteraciones 🌾. Asimismo, se empleó la capa NDSI, conformada por las bandas (B3 – B8) / (B3 + B8), representada en color azul, donde se evidencia que no hubo crecientes ni sequías en el río 🌤️. </p>
+            </div>
+        </div>
+        <!-- Nilo -->
+        <div class="col-md-6">
+            <div class="border rounded p-3 shadow-sm h-100">
+                <img src="img/nilo.png" alt="Nilo" class="img-fluid rounded mb-3 mx-auto d-block">
+                <p>📍 <strong>Nilo:</strong> En Nilo, la nubosidad en cada imagen fue del 30.2% (2020) y 27.5% (2024), por lo cual se utilizó la capa NDVI, combinada por las bandas (B8 – B4) / (B8 + B4), representada en tonos verdes que muestran alteraciones en la vegetación. 🌿 La capa NDSI, conformada por las bandas (B3 – B8) / (B3 + B8) y representada en azul, evidencia cambios significativos en el régimen hídrico, reflejando tanto crecientes como sequías en la zona. 💧</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Imagenes satelitales Resultados End -->
+
+
+
+
+    <!-- Testimonial Start -->
+
+    <!-- Testimonial End -->
+        
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-body footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <div class="text-center">
+    <img src="img/COPER.png" alt="Descripción de la imagen" class="img-fluid rounded" style="max-width: 300px;">
+</div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Sitio web</h5>
+                    <a class="btn btn-link" href="index.html">Inicio</a>
+                    <a class="btn btn-link" href="about.html">sobre el proyecto</a>
+                    <a class="btn btn-link" href="service.html">Resultados</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Alto Magdalena</h5>
+                    <div class="row g-2">
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/magda_ri.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/Rio.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/Guata.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/mag3.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/alto3.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/mag1.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+                        <br>Distributed By <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
